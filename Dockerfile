@@ -1,4 +1,4 @@
-FROM openjdk:25-slim
+FROM eclipse-temurin:21-jre-jammy
 WORKDIR /app
 COPY target/paypulse-java-app-1.0.0.jar app.jar
 EXPOSE 8081
